@@ -4,7 +4,7 @@
 # uv add chromadb pypdf python-dotenv openai
 # Step 1: Load the PDF file and read the content
 # Step 2: Break the file content into chunks (by following chunking strategy)
-# Step 3: Setup embedding model (text-embedding-3-small is our pick - needs api key)
+# Step 3: Setup embedding model (sentence transformers is our pick - needs NO api key)
 # Step 4: embedding model will return vector embeddings
 # Step 5: setup chroma db, connect to it
 # Step 6: create collection in chromadb and ingest the vector embeddings
