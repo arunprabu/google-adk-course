@@ -5,7 +5,8 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "google-adk>=2.15.0",
+    "google-adk[mcp]>=2.15.0",
+    "langsmith[google-adk]>=0.16.3",
     "litellm>=1.84",
     "python-dotenv>=1.2.4",
 ]
