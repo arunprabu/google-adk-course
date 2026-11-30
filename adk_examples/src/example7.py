@@ -96,4 +96,4 @@ while True:
             print("AI:", event.content.parts[0].text)
 
 
-# uv run src/example5.py
+# uv run src/example7.py
