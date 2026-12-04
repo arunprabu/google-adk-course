@@ -10,6 +10,7 @@ load_dotenv()
 # This wont answer about weather in specific cities. there are no tools to the agent
 # check example 2 .
 
+
 my_agent = Agent(
     name="weather_agent",  # name of the agent
     model=LiteLlm(model="openai/gpt-6-luna"),  # brain
